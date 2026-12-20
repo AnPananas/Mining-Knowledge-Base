@@ -1,0 +1,17 @@
+views:
+  - type: table
+    name: представление
+    filters:
+      and:
+        - type == "paper"
+        - '!file.name.contains("paper")'
+    order:
+      - file.name
+      - year
+      - status
+      - doi
+      - topics
+      - title
+    sort:
+      - property: year
+        direction: ASC
